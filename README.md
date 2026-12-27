@@ -4,7 +4,9 @@ A two-wheeled robot that uses PID-controller with accelerometer and gyroscope da
 The project also features desktop user interfaces for tuning the PID parameters wirelessly and for remote control.
 The source code is Micropython extended with some custom c++ modules that are frozen into the binary.
 
-<video src="https://github.com/user-attachments/assets/4853bf55-4256-4b5c-aa26-172c8961ecdb"></video>
+<video width="500px" src="media/bot_driving.mp4"></video>
+
+<img width="400px" src="media/bot-exploded.png">
 
 ## Control options
 
